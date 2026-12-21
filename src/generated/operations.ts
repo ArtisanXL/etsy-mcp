@@ -564,13 +564,6 @@ export const operations: OperationDescriptor[] = [
         "minimum": 1
       },
       {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
-      },
-      {
         "name": "tracking_code",
         "in": "body-json",
         "required": false,
@@ -2052,13 +2045,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The number of records to skip before selecting the first result.",
         "minimum": 0
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -2317,13 +2303,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The numeric ID for a specific [product](/documentation/reference#tag/ShopListing-Product) purchased from a listing.",
         "minimum": 1
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -2542,13 +2521,6 @@ export const operations: OperationDescriptor[] = [
         }
       },
       {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
-      },
-      {
         "name": "currency",
         "in": "query",
         "required": false,
@@ -2713,13 +2685,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The number of records to skip before selecting the first result.",
         "minimum": 0
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -2751,13 +2716,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The unique positive non-zero numeric ID for an Etsy Shop.",
         "minimum": 1
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -2835,13 +2793,6 @@ export const operations: OperationDescriptor[] = [
           "up",
           "down"
         ]
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter is needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -3516,13 +3467,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The numeric ID for the [receipt](/documentation/reference#tag/Shop-Receipt) associated to this transaction.",
         "minimum": 1
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -3602,13 +3546,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The number of records to skip before selecting the first result.",
         "minimum": 0
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -3640,13 +3577,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The numeric ID for the [receipt](/documentation/reference#tag/Shop-Receipt) associated to this transaction.",
         "minimum": 1
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -3687,13 +3617,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The number of records to skip before selecting the first result.",
         "minimum": 0
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -3825,13 +3748,6 @@ export const operations: OperationDescriptor[] = [
         "type": "boolean",
         "description": "When `true`, the endpoint will only return the canceled receipts. When `false`, the endpoint will only return non-canceled receipts.",
         "nullable": true
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       }
     ]
   },
@@ -5440,13 +5356,6 @@ export const operations: OperationDescriptor[] = [
         "type": "integer",
         "description": "The numeric ID for the [receipt](/documentation/reference#tag/Shop-Receipt) associated to this transaction.",
         "minimum": 1
-      },
-      {
-        "name": "legacy",
-        "in": "query",
-        "required": false,
-        "type": "boolean",
-        "description": "This parameter needed to enable new parameters and response values related to processing profiles."
       },
       {
         "name": "was_shipped",
